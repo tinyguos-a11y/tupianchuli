@@ -204,6 +204,11 @@ for i, name in enumerate(games, 1):
     elif name in cdn:
         # a fuzzy filename match must never shadow real CDN art for this title
         src = cdn[name]["portrait"]
+        if not os.path.exists(src):
+            # resolve.json 可能来自另一台机器，按文件名回落到本地 raw/portrait
+            local = os.path.join(CDN, os.path.basename(src))
+            if os.path.exists(local):
+                src = local
         trim = 0.92
     else:
         cand = difflib.get_close_matches(key, list(lookup), n=1, cutoff=0.90)
