@@ -1,0 +1,15 @@
+﻿# 素材与产出（体积大，不入库）
+assets/
+raw/
+raw_fallback/
+output/
+output_final/
+preview/
+preview_final/
+*.webp
+*.img
+
+# 系统
+Thumbs.db
+.DS_Store
+__pycache__/
