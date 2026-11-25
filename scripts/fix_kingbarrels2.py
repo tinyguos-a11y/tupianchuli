@@ -7,8 +7,8 @@ vignette instead of a pasted band.
 import json, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 SRC = r"c:\Users\neo\.dsh\attachments\v1\objects\0d\0ddbaa73e42b99465801151359c82dc376151a6967a51cf247b6c3c227849235"
 OUT = os.path.join(ROOT, "output_final")
 PREV = os.path.join(ROOT, "preview_final")

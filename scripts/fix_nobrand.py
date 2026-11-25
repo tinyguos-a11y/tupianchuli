@@ -6,8 +6,9 @@ adding our brand line (use when the artwork already carries a provider mark).
 import difflib, json, os, re, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
+from paths import ROOT
 
-B = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
+B = ROOT
 OUT = os.path.join(B, "output_final")
 PREV = os.path.join(B, "preview_final")
 SUPPLIED = os.path.join(B, "playtech")

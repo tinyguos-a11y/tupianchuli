@@ -3,8 +3,9 @@ brand line on top."""
 import os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-B = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
+B = ROOT
 OUT = os.path.join(B, "output_final")
 BOLD = r"C:\Windows\Fonts\arialbd.ttf"
 W, H = 218, 288

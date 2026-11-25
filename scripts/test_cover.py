@@ -6,9 +6,10 @@ so the title survives the crop; otherwise the window is centred.
 import os
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import numpy as np
+from paths import ROOT
 
-SRC_DIR = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218\raw\portrait"
-BASE = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
+SRC_DIR = os.path.join(ROOT, 'raw', 'portrait')
+BASE = ROOT
 OUT = os.path.join(BASE, "test2")
 os.makedirs(OUT, exist_ok=True)
 W, H = 218, 288

@@ -7,8 +7,9 @@ blurred so it melts into the rows above.
 import json, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-B = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
+B = ROOT
 SRC = r"C:\Users\neo\.dsh\attachments\v1\objects\19\19b524762ba67952284f604832fd27409d35bbf539457d09ebaea62eff466306"
 OUT = os.path.join(B, "output_final")
 PREV = os.path.join(B, "preview_final")

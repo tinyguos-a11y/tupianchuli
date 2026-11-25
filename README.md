@@ -31,6 +31,7 @@ config/
   manifest_111.csv      产出清单：序号 / 游戏名 / 文件名 / 源文件 / 字节数
 scripts/
   batch_compose.py      主批处理脚本（核心，读 games.json 全量出图）
+  paths.py              统一解析素材根目录（TUPIAN_ROOT）
   fix_with_brand.py     单张修复：保留全图 + 加厂商名
   fix_nobrand.py        单张修复：保留全图 + 不加厂商名
   fix_cover_mark.py     单张修复：覆盖别家厂名 + 加我们的
@@ -45,7 +46,7 @@ scripts/
 ```bash
 pip install -r requirements.txt
 
-# 1. 把素材放进 assets/（文件名 = 游戏名，扩展名不限）
+# 1. 把素材放进根目录的 raw/portrait/ 与 playtech/（文件名 = 游戏名）
 # 2. 全量出图
 python scripts/batch_compose.py
 
@@ -55,7 +56,22 @@ python scripts/fix_nobrand.py "游戏名"
 python scripts/fix_cover_mark.py "游戏名"
 ```
 
-脚本里的 `batch_218/...` 根路径需要改成你本地的路径。
+## 素材根目录
+
+所有脚本共用一个根目录（原来的 `batch_218`），统一由 `scripts/paths.py` 解析：
+
+1. 环境变量 `TUPIAN_ROOT`（优先）
+2. 未设置时用仓库下的 `batch_218/`
+
+```bash
+# PowerShell
+$env:TUPIAN_ROOT = "D:\素材\batch_218"
+python scripts/batch_compose.py
+
+# bash
+export TUPIAN_ROOT=/data/batch_218
+python scripts/batch_compose.py
+```
 
 ## 依赖
 

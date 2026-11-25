@@ -7,8 +7,8 @@ Both get the bold PLAYTECH line, 16 px rounding and WebP q90.
 import json, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 NEW = r"C:\Users\neo\.dsh\attachments\v1\objects\c1\c1891a0cb40c643c8b2c7da97c8d31ec285e7b79d9efb95a16d4777b1426b149"
 SRC = os.path.join(ROOT, "playtech", "Dragon-Bond.jpg")
 OUT = os.path.join(ROOT, "output_final")

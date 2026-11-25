@@ -2,8 +2,8 @@
 added and nothing is trimmed off the bottom."""
 import os
 from PIL import Image, ImageDraw, ImageFilter
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 SRC = os.path.join(ROOT, "playtech", "Jackpot Bells 10000.jpg")
 OUT = os.path.join(ROOT, "output_final")
 PREV = os.path.join(ROOT, "preview_final")

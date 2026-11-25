@@ -8,8 +8,8 @@ colour fade at the bottom; 16 px rounded alpha; WebP q90.
 import json, os
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import numpy as np
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 OUT = os.path.join(ROOT, "output_final")
 PREV = os.path.join(ROOT, "preview_final")
 os.makedirs(OUT, exist_ok=True); os.makedirs(PREV, exist_ok=True)

@@ -6,8 +6,8 @@ nothing is lost), a soft bottom scrim so the brand line stays crisp, 16 px round
 import json, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 SRC = r"C:\Users\neo\.dsh\attachments\v1\objects\56\5615945b73c0083b65fc071c5a5b6ec7e3d24fe912f1fe03b33ef0d116000ff5"
 PREV = os.path.join(ROOT, "preview_final")
 OUT = os.path.join(ROOT, "output_final")

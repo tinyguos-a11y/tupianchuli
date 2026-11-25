@@ -5,8 +5,9 @@
 import difflib, json, os, re, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-B = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
+B = ROOT
 OUT = os.path.join(B, "output_final")
 PREV = os.path.join(B, "preview_final")
 SUPPLIED = os.path.join(B, "playtech")

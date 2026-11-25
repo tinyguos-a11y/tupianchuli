@@ -3,8 +3,8 @@ middle band (the gown). The logo block position is detected so it is never cut."
 import json, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 SRC = r"C:\Users\neo\.dsh\attachments\v1\objects\6e\6ecd96dd71457bee609d813d0f9109664eee70395f9761e545745f1037d697e4"
 PREV = os.path.join(ROOT, "preview_final")
 W, H = 218, 288

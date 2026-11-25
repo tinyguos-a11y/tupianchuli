@@ -4,8 +4,8 @@ continuously instead of leaving the hard band."""
 import json, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 SRC = r"C:\Users\neo\.dsh\attachments\v1\objects\69\695106afcd22bd21fd85e7a605ff417fa5e1b59695497aed071381ae0b1f5dfc"
 PREV = os.path.join(ROOT, "preview_final")
 OUT = os.path.join(ROOT, "output_final")

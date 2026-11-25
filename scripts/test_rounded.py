@@ -2,9 +2,10 @@
 import os
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import numpy as np
+from paths import ROOT
 
-SRC = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218\raw\portrait\media.royalpanda.com__sakura-fortune-portrait.jpg"
-BASE = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
+SRC = os.path.join(ROOT, 'raw', 'portrait', 'media.royalpanda.com__sakura-fortune-portrait.jpg')
+BASE = ROOT
 OUT = os.path.join(BASE, "test")
 os.makedirs(OUT, exist_ok=True)
 W, H = 218, 288

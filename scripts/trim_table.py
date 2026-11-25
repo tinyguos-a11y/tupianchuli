@@ -1,7 +1,7 @@
 """Per-file trim table for the supplied artwork (normalised keys)."""
 import json, os, re
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 SRC_DIR = os.path.join(ROOT, "playtech")
 
 TRIM = {

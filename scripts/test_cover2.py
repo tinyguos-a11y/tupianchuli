@@ -7,9 +7,10 @@ height comes off the top (sky) and the empty foreground.
 import os
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import numpy as np
+from paths import ROOT
 
-SRC_DIR = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218\raw\portrait"
-OUT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218\test2"
+SRC_DIR = os.path.join(ROOT, 'raw', 'portrait')
+OUT = os.path.join(ROOT, 'test2')
 os.makedirs(OUT, exist_ok=True)
 W, H = 218, 288
 RATIO = W / H

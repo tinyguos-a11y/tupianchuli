@@ -1,9 +1,10 @@
 """Sakura Fortune - final 218x288 tile: cover crop (no padding), 16px rounded, no bar."""
 import os
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-SRC = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218\raw\portrait\media.royalpanda.com__sakura-fortune-portrait.jpg"
-OUT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218\final_test"
+SRC = os.path.join(ROOT, 'raw', 'portrait', 'media.royalpanda.com__sakura-fortune-portrait.jpg')
+OUT = os.path.join(ROOT, 'final_test')
 os.makedirs(OUT, exist_ok=True)
 W, H = 218, 288
 FONT = r"C:\Windows\Fonts\arialbd.ttf"

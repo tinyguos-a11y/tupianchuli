@@ -2,8 +2,8 @@
 no bands / no blur / no fade."""
 import json, os
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 SRC = os.path.join(ROOT, "playtech", "Gold Trio Leprechaun's Luck Race Bonanzas.jpg")
 OUT = os.path.join(ROOT, "output_final")
 PREV = os.path.join(ROOT, "preview_final")

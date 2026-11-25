@@ -7,8 +7,8 @@ game logo. That also removes the SlotCatalog watermark in the top-left corner.
 import json, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 SRC = r"C:\Users\neo\.dsh\attachments\v1\objects\67\67c9eca586539da86323a186795b7d51bb0acd6d2bc463a3b171f0e522506adf"
 OUT = os.path.join(ROOT, "output_final")
 PREV = os.path.join(ROOT, "preview_final")

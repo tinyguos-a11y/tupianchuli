@@ -12,8 +12,8 @@ Per tile:
 import difflib, json, os, re
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 SUPPLIED = os.path.join(ROOT, "playtech")
 CDN = os.path.join(ROOT, "raw", "portrait")
 OUT = os.path.join(ROOT, "output_final")

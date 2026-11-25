@@ -6,8 +6,8 @@ with the same spec, and lays out a review sheet.
 import json, os
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import numpy as np
+from paths import ROOT
 
-ROOT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
 SRC = os.path.join(ROOT, "raw_fallback")
 OUT = os.path.join(ROOT, "output_fallback")
 PREV = os.path.join(ROOT, "preview_fallback")

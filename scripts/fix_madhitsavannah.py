@@ -2,8 +2,9 @@
 import json, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from paths import ROOT
 
-B = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218"
+B = ROOT
 SRC = os.path.join(B, "playtech", "Mad Hit Savannah.png")
 OUT = os.path.join(B, "output_final")
 PREV = os.path.join(B, "preview_final")

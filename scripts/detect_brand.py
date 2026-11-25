@@ -3,8 +3,9 @@ where to cut, so the artwork can be cropped above it."""
 import json, os
 import numpy as np
 from PIL import Image
+from paths import ROOT
 
-SRC = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218\playtech"
+SRC = os.path.join(ROOT, 'playtech')
 
 
 def detect(path):

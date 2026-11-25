@@ -3,9 +3,10 @@ sitting on a soft gradient fade at the bottom of the art (no solid bar)."""
 import os
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import numpy as np
+from paths import ROOT
 
-SRC = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218\raw\portrait\media.royalpanda.com__sakura-fortune-portrait.jpg"
-OUT = r"C:\Users\neo\Documents\deepseek-harness\default-workspace\batch_218\final_test4"
+SRC = os.path.join(ROOT, 'raw', 'portrait', 'media.royalpanda.com__sakura-fortune-portrait.jpg')
+OUT = os.path.join(ROOT, 'final_test4')
 os.makedirs(OUT, exist_ok=True)
 W, H = 218, 288
 REG = r"C:\Windows\Fonts\arial.ttf"
