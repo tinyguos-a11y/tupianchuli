@@ -1,0 +1,180 @@
+{
+  "tile": {
+    "width": 218,
+    "height": 288,
+    "radius": 16,
+    "quality": 92,
+    "supersample": 3
+  },
+  "vendor": "PLAYTECH",
+  "defaults": {
+    "alpha": 0.96,
+    "ramp": 0.20,
+    "crop_top": 0.35,
+    "vendor": 0.918,
+    "bottom": 0.878
+  },
+  "jobs": [
+    {
+      "game": "Eagle Cash Collect & Link",
+      "file": "Eagle Cash Collect & Link.webp",
+      "mode": "plain",
+      "crop_top": 0.5
+    },
+    {
+      "game": "Piggies and Diamonds",
+      "file": "piggies_and_diamonds_slot.webp",
+      "crop": [0.55, 1.0],
+      "band": 0.55,
+      "overrides": { "alpha": 0.72, "ramp": 0.20 }
+    },
+    {
+      "game": "FashionTV Bank Cash Collect",
+      "file": "FashionTV Bank Cash Collect.jpg",
+      "crop": [0.665, 1.0],
+      "band": 0.595,
+      "overrides": {
+        "crop_top": 0.0,
+        "alpha": 0.74,
+        "ramp": 0.20,
+        "vendor": 0.946,
+        "bottom": 0.893
+      }
+    },
+    {
+      "game": "Gold Trio Lil Demon",
+      "file": "Gold Trio Lil Demon.jpg",
+      "band": 0.56
+    },
+    {
+      "game": "15 Diamonds",
+      "file": "15 Diamonds.jpg",
+      "band": 0.52,
+      "overrides": { "ramp": 0.22, "alpha": 0.97, "text_shift": 0.045 }
+    },
+    {
+      "game": "Catrina's Coins",
+      "file": "Catrina’s Coins.jpg",
+      "band": 0.545,
+      "overrides": { "soft_end": 0.575, "soft_alpha": 0.50, "ramp": 0.08 }
+    },
+    {
+      "game": "Cougar Blitz",
+      "file": "Cougar Blitz.webp",
+      "band": 0.455,
+      "overrides": { "ramp": 0.16, "alpha": 0.98 }
+    },
+    {
+      "game": "Jackpot Bells 10000",
+      "file": "Jackpot Bells 10000.jpg",
+      "band": 0.47
+    },
+    {
+      "game": "King of the Barrels",
+      "file": "King of the Barrels.webp",
+      "band": 0.555,
+      "overrides": { "ramp": 0.045 }
+    },
+    {
+      "game": "Lion Mania",
+      "file": "lionmania.webp",
+      "band": 0.52,
+      "overrides": { "ramp": 0.20 }
+    },
+    {
+      "game": "Mad Hit Savannah",
+      "file": "Mad Hit Savannah.jpg",
+      "band": 0.43,
+      "overrides": { "ramp": 0.045 }
+    },
+    {
+      "game": "The Jokeress 10000",
+      "file": "The Jokeress 10000.jpg",
+      "band": 0.56
+    },
+    {
+      "game": "Toro Mania",
+      "file": "Toro Mania crop.png",
+      "band": 0.62,
+      "overrides": { "colour": [25, 110, 175], "ramp": 0.09 }
+    },
+    {
+      "game": "Leprechaun's Luck Mega Cash Collect",
+      "file": "Leprechaun crop.png",
+      "crop": [0.125, 1.0],
+      "band": 0.62
+    },
+    {
+      "game": "Grizzly Blitz",
+      "file": "grizzly_bear2.png",
+      "band": 0.70,
+      "overrides": { "colour": [98, 62, 40], "ramp": 0.12 }
+    },
+    {
+      "game": "Ultra Ace",
+      "file": "ultraace_tile.jpg",
+      "crop": [0.02, 0.335],
+      "band": 0.58,
+      "overrides": { "colour": [202, 130, 96], "alpha": 0.78, "ramp": 0.16 }
+    },
+    {
+      "game": "King of Olympus",
+      "file": "King of Olympus.avif",
+      "crop": [0.02, 0.36],
+      "band": 0.60
+    },
+    {
+      "game": "Super Stepper",
+      "file": "Super Stepper.jpg",
+      "crop": [0.52, 1.0],
+      "band": 0.62
+    },
+    {
+      "game": "Ready, Steady, Robo",
+      "file": "Ready, Steady, Robo.webp",
+      "crop": [0.66, 1.0],
+      "band": 0.55
+    },
+    {
+      "game": "Monkey Mania 2",
+      "file": "Monkey Mania 2.png",
+      "band": 0.595,
+      "overrides": { "ramp": 0.045, "alpha": 0.97 }
+    },
+    {
+      "game": "Oink Oink Oink: Astrosnouts",
+      "file": "Oink Oink OinkAstrosnouts.webp",
+      "crop": [0.5, 1.0],
+      "band": 0.62
+    },
+    {
+      "game": "Oriana's Orbs",
+      "file": "Oriana Orbs correct.webp",
+      "band": 0.465,
+      "overrides": {
+        "crop_top": 0.0,
+        "soft_end": 0.525,
+        "soft_alpha": 0.42,
+        "ramp": 0.135
+      }
+    },
+    {
+      "game": "Goal Goal Goal: Pachin-Goal",
+      "file": "Goal Goal GoalPachin-Goal.jpg",
+      "crop": [0.0, 0.42],
+      "band": 0.60
+    },
+    {
+      "game": "King Richwin",
+      "file": "King Richwin.webp",
+      "mode": "plain",
+      "crop_top": 0.5
+    },
+    {
+      "game": "Buffalo Blitz",
+      "file": "Buffalo Blitz.jpg",
+      "crop": [0.0, 0.45],
+      "band": 0.58
+    }
+  ]
+}

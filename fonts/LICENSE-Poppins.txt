@@ -1,0 +1,7 @@
+﻿Poppins (OFL-1.1)
+=================
+文件: Poppins.ttf  (Variable Font, wght 100-900)
+来源: https://github.com/google/fonts/tree/main/ofl/poppins
+许可: SIL Open Font License 1.1 —— 可自由用于商业项目，允许嵌入与再分发。
+      完整许可见 https://scripts.sil.org/OFL
+用途: 图块标题字体（默认取 ExtraBold 700/800）。

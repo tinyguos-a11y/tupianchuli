@@ -1,16 +1,25 @@
-﻿# 素材与产出（体积大，不入库）
+# 素材与产物（体积大、含版权，不入库）
+input/
+output/
 assets/
-batch_218/
 raw/
 raw_fallback/
-output/
 output_final/
+output_fallback/
 preview/
 preview_final/
 *.webp
+*.jpg
+*.jpeg
+*.png
+*.avif
 *.img
+
+# 打包产物
+*.zip
 
 # 系统
 Thumbs.db
 .DS_Store
 __pycache__/
+*.pyc
